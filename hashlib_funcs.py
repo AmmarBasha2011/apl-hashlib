@@ -36,5 +36,5 @@ HASHLIB_HELP = [
 
 # Import detection
 IMPORT_NAME = "hashlib"
-IMPORT_CHECK = "hashlib\."
+IMPORT_CHECK = r"hashlib\."
 IMPORT_STATEMENT = "import hashlib"
