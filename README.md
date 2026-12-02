@@ -26,6 +26,7 @@
 | `تجزئة_sha256` | `hashlib.sha256` | دالة |
 | `تجزئة_sha512` | `hashlib.sha512` | دالة |
 | `اشتق_مفتاح` | `hashlib.pbkdf2_hmac` | دالة |
+| `تجزئة_sha1` | `hashlib.sha1` | دالة |
 
 ## الملفات
 

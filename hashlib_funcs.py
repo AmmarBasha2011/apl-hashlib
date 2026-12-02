@@ -16,6 +16,7 @@ HASHLIB_FUNCS = {
     
     # دوال (Functions)
     "اشتق_مفتاح": "hashlib.pbkdf2_hmac",
+    "تجزئة_sha1": "hashlib.sha1",
 }
 
 HASHLIB_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(HASHLIB_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
